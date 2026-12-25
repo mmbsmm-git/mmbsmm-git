@@ -23,7 +23,7 @@ md3设计
 fluent设计  
 猫  
 fedora linux（虽然我现在用的CachyOS，因为性能好，这何尝不是一种ntr😅）  
-gnome  
+gnome以及cosmic
 # 喜欢做的事  
 ~~构思未来~~ 沉迷于幻想中  
 折腾安卓设备  
